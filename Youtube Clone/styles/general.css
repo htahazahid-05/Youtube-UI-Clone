@@ -1,0 +1,94 @@
+body{
+    font-family: Roboto, Arial;
+    height: 1250px;
+    background-color: rgb(244, 241, 241);
+}
+
+.main-body{
+    margin-left: 60px;
+    margin-top: 75px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 50px;
+    column-gap: 30px;
+    padding-left: 20px;
+    padding-top: 35px;
+}
+
+.video-container{
+    width: 295px;
+    height: 242px;
+}
+
+.thumbnail-container{
+    position: relative;
+}
+
+.time{
+    position: absolute;
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    bottom: 12px;
+    right: 8px;
+    padding: 4px 6px;
+}
+
+.thumbnail{
+    width: 295px;
+    cursor: pointer;
+}
+
+.video-preview-container{
+    display: flex;
+    margin-top: 6px;
+}
+
+.cp{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.info-container{
+    margin-left: 6px;
+}
+
+.title{
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+    font-weight: 500;
+    color: black;
+}
+
+.cn{
+    cursor: pointer;
+}
+
+.cn,
+.stats{
+    font-size: 14px;
+    color: gray;
+}
+
+@media (max-width: 750px) {
+    .main-body{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 999px) {
+    .main-body{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .main-body{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}

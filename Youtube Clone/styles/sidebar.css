@@ -1,0 +1,55 @@
+.sidebar{
+    position: fixed;
+    top: 75px;
+    left: 0;
+    bottom: 0;
+    width: 75px;
+    cursor: pointer;
+    z-index: 100;
+    background-color: white;
+}
+
+.sec{
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-right: 8px;
+    width: 65px;
+    border-radius: 2px;
+}
+
+.sec:hover{
+    background-color: rgb(228, 228, 228);
+    transition: background-color 0.15s;
+}
+
+.home{
+    width: 24px;
+}
+
+.explore{
+    width: 24px;
+}
+
+.subscriptions{
+    width: 20px;
+}
+
+.originals{
+    width: 24px;
+}
+
+.yt-music{
+    width: 24px;
+}
+
+.library{
+    width: 24px;
+}
+
+.text{
+    font-size: 10px;
+    margin-top: 4px;
+}
